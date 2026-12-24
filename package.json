@@ -1,0 +1,10 @@
+{
+  "name": "nbcu-leadverify",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Serverless backend proxy and classic Navy/Sky dashboard for NBCU lead verification",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {}
+}
